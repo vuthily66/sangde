@@ -75,18 +75,6 @@ export default function FarmRental({ farms, onAdopt, onGoFarm, onGoTravel }: Pro
             );
           })}
         </div>
-        <h3 className="mb-3 mt-10 text-lg font-extrabold">채소 밭</h3>
-        <div className="grid gap-6 md:grid-cols-2">
-          {FARM_PRODUCTS.filter((p) => p.id !== 'tangerine').map((p) => (
-            <ProductCard
-              key={p.id}
-              product={p}
-              owned={farms.find((f) => f.cropType === p.id)}
-              onSelect={(tree) => setSelected({ product: p, tree })}
-              onGoFarm={onGoFarm}
-            />
-          ))}
-        </div>
       </section>
 
       <Discover onGoTravel={onGoTravel} />
