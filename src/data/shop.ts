@@ -5,6 +5,7 @@ import cabbageImg from '../assets/shop/cabbage.webp';
 import kohlrabiImg from '../assets/shop/kohlrabi.webp';
 import broccoliBasketImg from '../assets/shop/broccoli-basket.webp';
 import cabbageHalfImg from '../assets/shop/cabbage-half.webp';
+import cabbageMiniImg from '../assets/shop/cabbage-mini.webp';
 import bundleImg from '../assets/shop/bundle.webp';
 
 /**
@@ -79,7 +80,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     id: 'cabbage-mini',
     name: '제주 한림 소구형 양배추',
     category: '양배추',
-    images: [cabbageHalfImg],
+    images: [cabbageMiniImg],
     amount: '4통 · 통당 약 1kg',
     price: 13900,
     salePrice: 10900,
